@@ -14,17 +14,6 @@
 
 ---
 
-# 🤖 Intelligent Support Ticket Classifier API
-
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-%E2%9A%A1%20Lightning%20Fast-brightgreen?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Docker](https://img.shields.io/badge/Docker-Ready-blue?logo=docker&logoColor=white)](https://www.docker.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
-> 🧠 An end-to-end **Machine Learning-powered NLP API** for real-time customer support ticket classification, emotion analysis, and entity extraction.
-
----
-
 ## 🌟 Overview
 
 Modern support systems handle thousands of tickets every day.  
@@ -176,8 +165,7 @@ curl -X POST "http://127.0.0.1:8000/analyze-ticket" -H "Content-Type: applicatio
 ---
 
 ## 📈 Future Improvements
-
-- Fine-tune BERT for multi-label classification  
+  
 - Integrate with real-time email/chatbot pipelines  
 - Store ticket logs in a database  
 - Add analytics dashboard for visualization  
@@ -188,7 +176,6 @@ curl -X POST "http://127.0.0.1:8000/analyze-ticket" -H "Content-Type: applicatio
 
 **Viswateja Chitturi**  
 💼 Machine Learning & AI Developer  
-🔗 [GitHub](#) • [LinkedIn](#)
 
 ---
 
