@@ -1,0 +1,15 @@
+# Python
+venv/
+*.pyc
+__pycache__/
+
+# Data
+# We add this because data files are often too large for GitHub
+data/
+
+# VS Code
+.vscode/
+
+# Docker
+# We can rebuild the image, no need to store it
+docker-compose.yml
